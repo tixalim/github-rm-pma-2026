@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">MyNoteHub</string>
+    <string name="my_notes">Moje poznámky</string>
+    <string name="no_notes">Zatím žádné poznámky. Přidej první přes +.</string>
+    <string name="add_note">Přidat poznámku</string>
+    <string name="new_note">Nová poznámka</string>
+    <string name="edit_note">Upravit poznámku</string>
+    <string name="title_hint">Název</string>
+    <string name="content_hint">Obsah</string>
+    <string name="save">Uložit</string>
+    <string name="delete">Smazat</string>
+    <string name="cancel">Zrušit</string>
+    <string name="fill_both">Vyplň název i obsah</string>
+    <string name="note_saved">Poznámka uložena</string>
+    <string name="note_deleted">Poznámka smazána</string>
+    <string name="delete_confirm">Opravdu chceš tuto poznámku smazat?</string>
+</resources>
