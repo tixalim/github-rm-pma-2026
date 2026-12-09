@@ -1,3 +1,16 @@
 <resources>
-    <string name="app_name">MyApp010aSharedTaskList</string>
+    <string name="app_name">Sdílené úkoly</string>
+    <string name="new_task_hint">Nový úkol…</string>
+    <string name="add">Přidat</string>
+    <string name="priority">Priorita</string>
+    <string name="delete_task">Smazat úkol</string>
+    <string name="task_done_title">Úkol dokončen</string>
+    <string name="task_done_text">Úkol „%1$s“ byl označen jako hotový.</string>
+    <string name="channel_name">Notifikace úkolů</string>
+
+    <string-array name="priority_levels">
+        <item>Nízká</item>
+        <item>Střední</item>
+        <item>Vysoká</item>
+    </string-array>
 </resources>
