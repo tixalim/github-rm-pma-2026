@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "875855686929",
+    "project_id": "sharedtaskslist26rm",
+    "storage_bucket": "sharedtaskslist26rm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:875855686929:android:7896ad318255a74df530b0",
+        "android_client_info": {
+          "package_name": "com.example.myapp010asharedtasklist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDp5NSDfFWzHzqSwwJkUbAOZHhXpGowmbQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
